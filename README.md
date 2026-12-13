@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there 🐼👋
 
-<!--
-**SparshRaina008/SparshRaina008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Sparsh, a student studying BS Economics & Statistical Sciences @ IISER Tirupati
 
-Here are some ideas to get you started:
+I am very much into low-level computing and programming at a core level and its use in quantitative finance fascinates me
+I am currently learning C++ along with CS fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+You can reach me via the LinkedIn profile in my bio
+
+Fun Facts about me:
+
+ • Nerd
+ • I like both tea & coffee but can live off of water
+ • I like money
